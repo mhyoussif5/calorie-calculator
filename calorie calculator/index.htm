@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>alorie calculator</title>
+
+</head>
+<style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+
+            body {
+                background-color: #999;
+                font-family: Arial, sans-serif;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                min-height: 100vh;
+                padding: 20px;
+            }
+
+            nav {
+                position: absolute;
+                top: 20px;
+                background: #000;
+                color: #fff;
+                padding: 10px 30px;
+                border-radius: 30px;
+            }
+
+            nav h1 {
+                font-size: 20px;
+                font-weight: normal;
+            }
+
+            .input {
+                background-color: #999;
+                border: 3px solid #000;
+                border-radius: 30px;
+                padding: 40px 30px;
+                width: 100%;
+                max-width: 350px;
+                display: flex;
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            input, select {
+                padding: 15px 20px;
+                border: none;
+                border-radius: 20px;
+                font-size: 14px;
+                background-color: #fff;
+            }
+
+            #calculate-btn {
+                padding: 15px 20px;
+                background-color: #6200ff;
+                color: white;
+                border: none;
+                border-radius: 20px;
+                font-size: 16px;
+                font-weight: bold;
+                cursor: pointer;
+                margin-top: 10px;
+            }
+
+            #calculate-btn:hover {
+                background-color: #5100dd;
+            }
+
+            div > div {
+                margin-top: 20px;
+            }
+
+            p {
+                color: #333;
+                margin: 10px 0;
+            }
+
+            footer {
+                position: absolute;
+                bottom: 20px;
+                background: #000;
+                color: #fff;
+                padding: 10px 20px;
+                border-radius: 30px;
+                display: flex;
+                align-items: center;
+                gap: 15px;
+                width: 90%;
+                max-width: 700px;
+            }
+
+            #inf-btn {
+                background: #fff;
+                color: #000;
+                border: none;
+                border-radius: 50%;
+                width: 40px;
+                height: 40px;
+                font-size: 20px;
+                cursor: pointer;
+                font-weight: bold;
+            }
+
+            footer p {
+                color: #fff;
+                margin: 0;
+                flex: 1;
+                text-align: center;
+            }
+        </style>
+<body>
+    <nav>
+        <h1>calorie calculator</h1>
+    </nav>
+    <div class="input">
+  <input type="number" id="your-weight" placeholder="your weight" >    
+  <input type="number" id="your-height" placeholder="your height (cm)">
+    <select name="your-type" id="select">
+        <option value="0" disabled selected>choose your type</option>
+        <option value="male">male</option>
+        <option value="female">female</option>
+    </select>
+    <input type="number" placeholder="your age" id="your-age">
+    <button id="calculate-btn">Calculate</button>
+    <div>
+        <p id="output"></p>
+        <p id="mody"></p>
+        <p id="category"></p>
+        <p id="your-food"></p>
+    </div>
+    </div>
+    <footer>
+        <button id="inf-btn">i</button>
+        <p>mo-programing &copy;2026</p>
+    </footer>
+    <div class="mpdel" hidden>
+
+    </div>
+</body>
+<script src="sestem.js"></script>
+</html>
